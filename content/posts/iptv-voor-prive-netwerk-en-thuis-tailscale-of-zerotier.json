@@ -1,0 +1,164 @@
+{
+  "slug": "iptv-voor-prive-netwerk-en-thuis-tailscale-of-zerotier",
+  "title": "IPTV streamen via privé-netwerk: Tailscale of ZeroTier thuis installeren",
+  "date": "2026-12-04",
+  "author": "IPTV Kopen Team",
+  "readTime": 9,
+  "excerpt": "Ontdek hoe je IPTV veilig streamt via een eigen privé-netwerk thuis met Tailscale of ZeroTier, inclusief installatie en optimalisatie.",
+  "cover": "/blog/generated/iptv-voor-prive-netwerk-en-thuis-tailscale-of-zerotier.jpg",
+  "coverAlt": "IPTV-streaming op een thuisnetwerk met Tailscale of ZeroTier voor veilig privégebruik",
+  "category": "technique",
+  "categoryLabel": "Probleemoplossing",
+  "sections": [
+    {
+      "heading": "Waarom een privé-netwerk voor IPTV essentieel is voor thuisgebruik",
+      "body": [
+        "Het streamen van <a href=\"https://nl.wikipedia.org/wiki/IPTV\" target=\"_blank\" rel=\"noopener noreferrer\">IPTV</a> via een traditionele internetverbinding brengt risico's met zich mee, zoals blootstelling aan DDoS-aanvallen of throttling door je internetprovider. Providers kunnen je <a href=\"https://www.speedtest.net/\" target=\"_blank\" rel=\"noopener noreferrer\">bandbreedte</a> beperken wanneer ze veel streamingverkeer detecteren, wat leidt tot buffering en haperingen. Een privé-netwerk zoals Tailscale of ZeroTier biedt een veilige tunnel tussen je apparaten, waardoor je IPTV-verkeer niet zichtbaar is voor buitenstaanders.",
+        "Bij een IPTV-abonnement van <strong>IPTV Kopen</strong> ontvang je streams in HD/4K-kwaliteit, maar zonder adequate beveiliging kunnen deze streams worden onderschept. Door een privé-netwerk op te zetten, creëer je een virtueel lokaal netwerk (VLAN) dat alleen toegankelijk is voor jouw apparaten. Dit voorkomt dat je internetverkeer wordt geanalyseerd door derden en verbetert de stabiliteit van je verbinding.",
+        "Het verschil met een VPN is dat een privé-netwerk geen extra encryptie-laag over alle internetverkeer gooit, maar alleen geselecteerde routes omleidt. Dit resulteert in minder overhead en lagere latentie, wat cruciaal is voor live tv-streams. Bovendien kun je met Tailscale of ZeroTier eenvoudig apparaten op verschillende locaties koppelen, zoals je thuis-smart-tv en je telefoon onderweg, zonder dat je steeds een VPN-server hoeft te verbinden.",
+        "Kortom, een privé-netwerk is geen vervanging van een VPN voor alle doeleinden, maar een gerichte oplossing voor IPTV-thuisgebruik. Het verhoogt de privacy, vermijdt throttling en zorgt dat je IPTV-abonnement optimaal presteert, zelfs op gedeelde of onbetrouwbare netwerken."
+      ],
+      "list": [
+        "Vermijd throttling door je internetprovider bij grote datastromen.",
+        "Stel een veilige tunnel in tussen al je apparaten met één muisklik.",
+        "Behoud lage latentie voor live tv zonder extra encryptie-overhead."
+      ]
+    },
+    {
+      "heading": "Tailscale versus ZeroTier: welk privé-netwerk past bij jouw IPTV-opstelling",
+      "body": [
+        "Tailscale en ZeroTier zijn beide populaire opties voor het opzetten van een privé-netwerk, maar ze verschillen in technische benadering. Tailscale is gebaseerd op WireGuard en biedt een eenvoudige configuratie via een centrale coördinatieserver, terwijl ZeroTier een eigen protocol gebruikt met meer geavanceerde netwerkconfiguraties. Voor IPTV-streaming is gebruiksgemak vaak doorslaggevend, maar ook stabiliteit en compatibiliteit met streaming-apps spelen een rol.",
+        "Tailscale werkt out-of-the-box op de meeste apparaten, inclusief Android TV, Apple TV en Linux. Het instellen van een netwerk duurt hooguit een paar minuten: je installeert de app, logt in met je Google- of Microsoft-account en deelt het netwerk met andere apparaten. ZeroTier vereist dat je een netwerk-ID aanmaakt en elk apparaat handmatig toevoegt, wat meer technische kennis vraagt. Voor iemand die snel en eenvoudig IPTV wil streamen, is Tailscale vaak de betere keuze.",
+        "Qua prestaties bij IPTV-streams presteren beide diensten vergelijkbaar, zolang je een stabiele internetverbinding hebt. Tailscale behaalt vaak lagere pingtijden dankzij WireGuard, terwijl ZeroTier meer controle biedt over routing en firewallregels. Heb je meerdere apparaten in één netwerk die gelijktijdig IPTV kijken, dan kan ZeroTier efficiënter omgaan met multicast-verkeer, maar voor de meeste thuisgebruikers is het verschil verwaarloosbaar.",
+        "Uiteindelijk hangt de keuze af van je comfortniveau met netwerktechniek. Als je gewoon veilig IPTV wilt kijken zonder gedoe, kies dan voor Tailscale. Wil je later schakelen naar ZeroTier, dan kun je dat eenvoudig doen zonder je IPTV-abonnement van IPTV Kopen aan te passen, want de streaming-apps (IPTV Smarters, TiviMate, GSE Smart IPTV of Smart IPTV) zijn onafhankelijk van het onderliggende netwerk.",
+        "Een aanbevolen lijst voor snelle start:",
+        "Installeer Tailscale op je router, smart-tv, smartphone en laptop voor maximale dekking.",
+        "Bij ZeroTier: maak één netwerk aan, voeg elk apparaat toe met het netwerk-ID en accepteer de leden via de web-interface.",
+        "Test de latentie met een ping-test naar een apparaat in het privé-netwerk voordat je IPTV gaat streamen."
+      ],
+      "list": []
+    },
+    {
+      "heading": "Stapsgewijze installatie van Tailscale voor IPTV-streaming op je thuisnetwerk",
+      "body": [
+        "Het installeren van Tailscale is eenvoudig en vereist geen server-hardware. Allereerst maak je een account aan op tailscale.com – je kunt dit koppelen aan Google, GitHub of Microsoft. Vervolgens installeer je de Tailscale-app op alle apparaten die je wilt verbinden: je ontvanger, smart-tv, telefoon en eventueel een NAS als je mediaserver. De app is beschikbaar voor Windows, macOS, Linux, Android, iOS, tvOS en zelfs als add-on voor routers met OpenWrt.",
+        "Nadat je op elk apparaat bent ingelogd met hetzelfde account, verschijnen ze automatisch in hetzelfde privé-netwerk. Je kunt dan IPTV streamen door de playlist-URL van je IPTV-abonnement van IPTV Kopen in te laden in een app zoals TiviMate of IPTV Smarters, maar nu via het Tailscale-IP-adres van je ontvanger of server. Dit zorgt dat het verkeer niet via de openbare internetroute gaat, maar via de versleutelde WireGuard-tunnel.",
+        "Een belangrijke optimalisatie is het uitschakelen van de exit node-functie van Tailscale, tenzij je expliciet al je internetverkeer via een andere locatie wilt leiden. Voor IPTV is het voldoende om alleen de specifieke apparaten te laten communiceren, want exit nodes kunnen de bandbreedte verminderen. Daarnaast kun je subnet routers inschakelen om apparaten in je fysieke thuisnetwerk (zoals een tv die geen Tailscale ondersteunt) alsnog via Tailscale te laten communiceren.",
+        "Test de verbinding door een stream te starten in HD of 4K en controleer of er buffering optreedt. Als je een vertraging ervaart, controleer dan of Tailscale je eigen IP-adres op een optimale manier routeert: in de web-interface kun je de route naar een apparaat forceren. Na configuratie stream je 24/7 zonder onderbreking, met dezelfde kwaliteit als een directe verbinding, maar met de extra privacy van privé-netwerk."
+      ],
+      "list": [
+        "Maak een Tailscale-account aan en installeer de app op alle apparaten.",
+        "Log in op elk apparaat met hetzelfde account zodat ze in één netwerk komen.",
+        "Schakel exit nodes uit en gebruik alleen directe apparaat-communicatie.",
+        "Voeg eventueel subnet routers toe voor apparaten die Tailscale niet ondersteunen."
+      ]
+    },
+    {
+      "heading": "ZeroTier configureren voor een stabiele IPTV-verbinding met meerdere apparaten",
+      "body": [
+        "ZeroTier vereist een iets technischere aanpak dan Tailscale, maar biedt meer controle over netwerksegmentatie. Begin met het aanmaken van een gratis account op my.zerotier.com en maak een nieuw netwerk aan. Noteer het Netwerk-ID (16 tekens) dat je krijgt; dit gebruik je op elk apparaat om verbinding te maken. Daarna installeer je de ZeroTier-app op Windows, macOS, Linux, Android, iOS, tvOS en op sommige routers via een Python of package manager.",
+        "Op elk apparaat voer je het Netwerk-ID in en schakel je de verbinding in. Vervolgens ga je naar de web-interface van ZeroTier en vink je de optie Auth voor elk aangesloten apparaat aan. Pas daarna kunnen ze met elkaar communiceren. Een veelgemaakte fout is dat gebruikers vergeten de autorisatie te bevestigen, waardoor apparaten wel in het netwerk verschijnen maar geen data kunnen uitwisselen – dit geldt ook voor IPTV-apps die de stream proberen op te halen.",
+        "Voor IPTV-streaming is het aan te raden om de Managed IP-adressen in ZeroTier te gebruiken. Je kunt handmatig IP-adressen toewijzen aan elk apparaat, zodat je in je IPTV-app (bijv. GSE Smart IPTV) eenvoudig het juiste IP-adres van je server of ontvanger kunt instellen. Daarnaast kun je firewallregels in ZeroTier definiëren om te voorkomen dat ongewenste apparaten toegang krijgen tot het netwerk, wat extra veiligheid biedt op gedeelde netwerken.",
+        "De prestaties van ZeroTier bij IPTV zijn stabiel, maar als je meerdere 4K-streams tegelijk wilt streamen, kan het nodig zijn om de MTU-waarde in de ZeroTier-instellingen aan te passen naar 1400 bytes om fragmentatie te voorkomen. Dit doe je in de apparaat-configuratie per client. Na een reboot van de app kun je de stream starten en controleren of de bitrate constant blijft. Met deze configuratie haal je gegarandeerd een solide privé-netwerkervaring."
+      ],
+      "list": [
+        "Maak een ZeroTier-netwerk aan via my.zerotier.com en noteer het Netwerk-ID.",
+        "Installeer de ZeroTier-app op elk apparaat en activeer het Netwerk-ID.",
+        "Autoriseer elk apparaat in de web-interface onder Members.",
+        "Stel handmatige Managed IP-adressen in voor een consistente routing.",
+        "Pas MTU-waarde aan naar 1400 bij problemen met 4K-streams."
+      ]
+    },
+    {
+      "heading": "Vergelijking: privé-netwerk versus VPN voor IPTV-abonnementen",
+      "body": [
+        "Een veelgestelde vraag is of een VPN of een privé-netwerk beter is voor IPTV. Het antwoord hangt af van je hoofddoel. Een VPN encrypteert al je internetverkeer en verbergt je IP-adres voor alle websites en diensten, wat nuttig is voor privacy in het algemeen, maar voor IPTV kan dit leiden tot hogere latentie en soms zelfs verbindingsproblemen omdat streamingdiensten VPN-verkeer vaak blokkeren.",
+        "Een privé-netwerk zoals Tailscale of ZeroTier encrypteert alleen het verkeer tussen apparaten die je zelf toevoegt. Dit betekent dat je IPTV-streams veilig zijn, terwijl je normale internetverkeer onversleuteld blijft – of je kunt later alsnog een VPN gebruiken voor andere taken. Het grote voordeel is dat je geen extra vertraging oploopt: de latentie blijft vrijwel gelijk aan een directe verbinding, omdat de tunnel alleen wordt opgezet tussen apparaten in je eigen netwerk.",
+        "Bovendien zijn VPNs vaak gelimiteerd in aantal apparaten of bandbreedte, terwijl privé-netwerken onbeperkt verbindingen toestaan (bij Tailscale tot 100 apparaten in de gratis laag). Voor een gezin met meerdere tv's, telefoons en tablets die allemaal IPTV kijken, is een privé-netwerk dus schaalbaarder. Ook kun je eenvoudig apparaten van vrienden of familie toevoegen om samen te kijken, zonder dat je je VPN-sleutels hoeft te delen.",
+        "Toch is er een scenario waarin een VPN nuttig kan zijn: als je IPTV wilt kijken op een openbaar wifi-netwerk, zoals in een hotel of café. In dat geval biedt een VPN bescherming tegen sniffers, terwijl een privé-netwerk alleen veilig is als je een exit node of router hebt die het verkeer doorstuurt. Voor thuisgebruik met een eigen stabiele router is een privé-netwerk echter efficiënter en eenvoudiger te combineren met je IPTV-abonnement van IPTV Kopen."
+      ],
+      "list": [
+        "Privé-netwerk: lagere latentie, onbeperkt apparaten, geen blokkades door IPTV-diensten.",
+        "VPN: encrypt al het verkeer, geschikt voor openbare wifi, mogelijk hogere ping.",
+        "Kies een privé-netwerk voor thuis en een VPN voor onderweg, of gebruik beide naast elkaar."
+      ]
+    },
+    {
+      "heading": "Optimale netwerkinstellingen voor hapervrije IPTV via privé-netwerk",
+      "body": [
+        "Zelfs met een perfect werkend privé-netwerk kunnen er haperingen optreden als de router of netwerkconfiguratie niet is geoptimaliseerd. Begin met het inschakelen van QoS (Quality of Service) op je router, zodat IPTV-verkeer prioriteit krijgt boven downloads of browsen. Dit is vooral belangrijk als meerdere apparaten tegelijk het netwerk belasten, bijvoorbeeld tijdens het gamen of videobellen.",
+        "Zorg dat je router de UPnP-functionaliteit uitschakelt, omdat dit een beveiligingsrisico vormt en soms interfereert met de tunnel-verbindingen van Tailscale of ZeroTier. Daarnaast is het aan te raden om een vaste IP-reservering in te stellen voor je media-apparaten, zodat de tunnel altijd hetzelfde adres gebruikt en er geen DNS-problemen ontstaan. Dit kun je meestal instellen in de DHCP-instellingen van je router.",
+        "Als je via een bekabelde verbinding streamt, gebruik dan een CAT6- of hogere ethernetkabel voor minimale packet loss. Bij wifi kan 5 GHz-banden een stabielere verbinding bieden dan 2,4 GHz, maar pas op voor interferentie van muren of andere netwerken. Configureer in de IPTV-app de buffer-grootte op gemiddeld (bijv. 10 seconden) om kortstondige fluctuaties op te vangen, zonder dat de stream vertraging oploopt.",
+        "Tot slot: houd je firmware en de privé-netwerk-apps up-to-date. Beide diensten pushen regelmatig updates met prestatieverbeteringen en beveiligingspatches. Na een update kan het nodig zijn om de apparaten opnieuw op te starten. Een minuut werk per maand bespaart je uren haperingen tijdens het kijken van je favoriete serie via je <a href=\"/iptv-abonnement\">IPTV abonnement</a>."
+      ],
+      "list": [
+        "Schakel QoS in op je router en geef IPTV-verkeer prioriteit.",
+        "Zet UPnP uit voor extra veiligheid en stabiliteit.",
+        "Gebruik vaste IP-reserveringen voor media-apparaten in het privé-netwerk.",
+        "Kies bedraad of 5 GHz wifi en pas buffer aan in de IPTV-app."
+      ]
+    },
+    {
+      "heading": "Problemen oplossen bij IPTV-streaming met Tailscale of ZeroTier",
+      "body": [
+        "Soms werkt het privé-netwerk wel, maar blijft de IPTV-stream haperen of start hij helemaal niet. Een veelvoorkomende oorzaak is dat de app geen verbinding kan maken met het IP-adres van de server in het privé-netwerk. Controleer of de IPTV-playlist (M3U) is geüpdatet met het juiste lokale IP-adres van je ontvanger, en niet het openbare IP-adres. Bij Tailscale zie je dat adres in de app als 'Tailscale IP' (100.x.x.x).",
+        "Als ZeroTier wordt gebruikt en streams tijdelijk wegvallen, controleer dan of de firewall van je router of computer het ZeroTier-verkeer blokkeert. Voeg in de firewall een uitzondering toe voor het ZeroTier-proces (zerotier-one) en de UDP-poorten die worden gebruikt (bijv. 9993). Soms helpt het om de Windows- of macOS-firewall volledig uit te schakelen als test – zet hem daarna weer aan met de juiste uitzonderingen.",
+        "Een ander punt is dat sommige IPTV-apps zoals TiviMate niet standaard zijn ontworpen voor privé-netwerken en een buffer kunnen weigeren als het IP-adres niet overeenkomt met het verwachte subnet. In dat geval kun je de app-instellingen aanpassen: ga naar Instellingen &gt; Algemeen en zet 'Network interface' op 'Any' of 'Wired'. Bij GSE Smart IPTV kun je expliciet een proxy of route opgeven via de geavanceerde instellingen, maar dat is meestal niet nodig.",
+        "Als niets lijkt te werken, reset dan de privé-netwerk-app op alle apparaten en maak een nieuw netwerk aan. Dit duurt slechts een paar minuten en elimineert eventuele configuratieconflicten. Vergeet niet om na de reset de apparaten opnieuw te autoriseren. Mocht het probleem aanhouden, neem dan contact op met IPTV Kopen's 24/7 WhatsApp-support voor hulp specifiek met je abonnement."
+      ],
+      "list": [
+        "Controleer of de M3U-playlist het privé IP-adres gebruikt en niet het openbare adres.",
+        "Voeg firewall-uitzonderingen toe voor ZeroTier UDP-poort 9993.",
+        "Pas in de IPTV-app de netwerkinterface aan op 'Any' of 'Wired'.",
+        "Reset de privé-netwerkconfiguratie en autoriseer apparaten opnieuw."
+      ]
+    },
+    {
+      "heading": "Veiligheid en privacy: hoe een privé-netwerk je IPTV-abonnement beschermt",
+      "body": [
+        "Wanneer je IPTV streamt via een normaal netwerk, is je verkeer zichtbaar voor je internetprovider en eventueel voor andere partijen die het netwerk monitoren. Ze kunnen zien dat je een IPTV-abonnement gebruikt, de metadata van de streams en mogelijk de inhoud als deze niet is versleuteld. Een privé-netwerk zoals Tailscale (met WireGuard) versleutelt al het verkeer tussen je apparaten met AES-256 of ChaCha20, waardoor je ISP alleen ziet dat er data naar een Tailscale-server gaat, maar niet wat de inhoud is.",
+        "Dit is vooral belangrijk in België en Nederland, waar internetproviders soms throttling toepassen op streamingverkeer of zelfs waarschuwingen sturen bij veel dataverbruik. Hoewel IPTV zelf legaal is, is het streamen van auteursrechtelijk beschermde content via illegale bronnen strafbaar. Maar ook bij een legaal IPTV-abonnement (zoals dat van IPTV Kopen met legitieme kanalen) biedt encryptie privacy: je wilt niet dat je kijkgedrag wordt bijgehouden of verkocht.",
+        "Een extra laag van veiligheid krijg je door in te loggen op je ZeroTier of Tailscale-netwerk met tweefactorauthenticatie (2FA). Hiermee voorkom je dat ongewenste apparaten toegang krijgen, zelfs als iemand je wachtwoord heeft. Bij Tailscale kun je ook 'Magic DNS' inschakelen, zodat je apparaten makkelijk te vinden zijn zonder dat je IP-adressen hoeft te onthouden, en de DNS-query's worden dan ook versleuteld.",
+        "Houd er rekening mee dat een privé-netwerk geen vervanging is voor een antivirus of een veilige wachtwoordpraktijk. Als een apparaat in je netwerk eenmaal is geïnfecteerd, kan het de tunnel gebruiken om andere apparaten te bereiken. Zorg dus dat je alle apparaten up-to-date houdt en gebruik sterke wachtwoorden. Met deze combinatie van maatregelen is je IPTV-ervaring niet alleen vloeiend, maar ook volledig privé."
+      ],
+      "list": [
+        "Schakel 2FA in voor je privé-netwerk als extra beveiligingslaag.",
+        "Gebruik Magic DNS in Tailscale voor eenvoudige toegang zonder IP-adressen.",
+        "Houd alle apparaten up-to-date om te voorkomen dat malware je privé-netwerk binnendringt."
+      ]
+    },
+    {
+      "heading": "Meer weten?",
+      "body": [
+        "Lees ook ons artikel over <a href=\"/nieuws/iptv-en-netneutraliteit-in-nederland-belgie\">IPTV en netneutraliteit in Nederland en België: wat de afschaffing elders betekent voor jou</a>."
+      ],
+      "list": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kan ik Tailscale of ZeroTier gebruiken op een smart-tv voor IPTV?",
+      "a": "Ja, beide diensten ondersteunen smart-tv's zoals Android TV, Apple TV en tv's met een browser. Installeer de app (Tailscale of ZeroTier) via de app store, log in met je account en het apparaat wordt automatisch aan je privé-netwerk toegevoegd. Wanneer je in een IPTV-app zoals TiviMate of IPTV Smarters de playlist van IPTV Kopen laadt, kun je het privé-IP-adres van je server gebruiken voor veilige streaming."
+    },
+    {
+      "q": "Wat is het verschil in snelheid tussen Tailscale en ZeroTier voor IPTV?",
+      "a": "In de meeste scenario's is het snelheidsverschil verwaarloosbaar, omdat beide diensten efficiënte encryptie gebruiken. Tailscale (WireGuard) heeft doorgaans iets lagere latency (5-15 ms extra) dankzij de minimale overhead. ZeroTier voegt gemiddeld 10-20 ms toe. Voor live tv is dit niet merkbaar, maar bij snelle sportuitzendingen kan Tailscale een klein voordeel bieden. Zorg dat je een router met goede prestaties hebt, want dat heeft meer invloed dan de dienst zelf."
+    },
+    {
+      "q": "Heb ik een aparte server nodig om een privé-netwerk voor IPTV op te zetten?",
+      "a": "Nee, een aparte server is niet vereist. Bij Tailscale en ZeroTier fungeert elk apparaat als een peer, en de coördinatie gebeurt via de cloud van de dienst (gratis). Je hebt dus geen eigen server thuis nodig. Wel is het handig om één apparaat (bijvoorbeeld je router of een oude pc) altijd aan te laten staan als 'hub', zodat andere apparaten die niet continu online zijn toch verbinding kunnen maken. Dit is echter optioneel."
+    },
+    {
+      "q": "Kan ik met een privé-netwerk IPTV kijken op meerdere apparaten tegelijk?",
+      "a": "Ja, dat is een van de grootste voordelen. Zowel Tailscale (tot 100 apparaten gratis) als ZeroTier (onbeperkt) ondersteunen meerdere apparaten in hetzelfde netwerk. Je kunt dus op je tv, telefoon, laptop en tablet tegelijk IPTV streamen, zolang je IPTV-abonnement van IPTV Kopen multi-screen ondersteunt. De streams blijven veilig en privé, en je hoeft geen aparte VPN-verbinding per apparaat te beheren."
+    },
+    {
+      "q": "Wat moet ik doen als mijn IPTV-strem hapert na het instellen van ZeroTier?",
+      "a": "Controleer eerst of de MTU-instelling niet te hoog is: stel in de ZeroTier-app op elk apparaat de MTU in op 1400. Verifieer daarna of de firewall van je router UDP-poort 9993 niet blokkeert. Als het probleem aanhoudt, probeer dan een ander apparaat als ontvanger (bijv. laptop in plaats van tv) om te isoleren of het aan het apparaat ligt. Reset ten slotte het ZeroTier-netwerk in de web-interface en autoriseer opnieuw. Raadpleeg anders de 24/7 WhatsApp-support van IPTV Kopen voor verdere hulp."
+    },
+    {
+      "q": "Is een privé-netwerk veiliger dan een VPN voor IPTV?",
+      "a": "Het hangt af van de context. Een VPN encrypteert al je internetverkeer en verbergt je IP voor alle diensten, wat meer privacy biedt op openbare netwerken. Een privé-netwerk encrypteert alleen het verkeer tussen jouw apparaten, waardoor je lagere latentie hebt en geen blokkades van IPTV-diensten riskeert. Voor thuisgebruik met een eigen router is een privé-netwerk veilig genoeg en efficiënter. Als je vaak op reis bent, overweeg dan een VPN voor onderweg en een privé-netwerk voor thuis."
+    }
+  ]
+}

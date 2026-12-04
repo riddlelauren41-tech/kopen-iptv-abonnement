@@ -587,5 +587,12 @@
     "category": "general",
     "status": "done",
     "slug": "iptv-voor-theater-en-toneelvoorstellingen-in-nederland-en-belgie"
+  },
+  {
+    "keyword": "IPTV voor privé-netwerk en thuis (Tailscale of ZeroTier)",
+    "angle": "Hoe je IPTV veilig kunt streamen via een eigen privé-netwerk thuis, met tips voor installatie en optimalisatie. Vergelijking met VPN voor IPTV-gebruik.",
+    "category": "technique",
+    "status": "done",
+    "slug": "iptv-voor-prive-netwerk-en-thuis-tailscale-of-zerotier"
   }
 ]
