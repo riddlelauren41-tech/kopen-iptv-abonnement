@@ -650,5 +650,12 @@
     "category": "install",
     "status": "done",
     "slug": "iptv-voor-virtual-reality-vr-headsets"
+  },
+  {
+    "category": "device",
+    "keyword": "IPTV op Hisense Smart TV",
+    "angle": "Stap-voor-stap handleiding voor het installeren en instellen van IPTV op een Hisense Smart TV, inclusief compatibiliteit met populaire apps zoals TiviMate en Smart IPTV.",
+    "status": "done",
+    "slug": "iptv-op-hisense-smart-tv"
   }
 ]
