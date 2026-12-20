@@ -657,5 +657,12 @@
     "angle": "Stap-voor-stap handleiding voor het installeren en instellen van IPTV op een Hisense Smart TV, inclusief compatibiliteit met populaire apps zoals TiviMate en Smart IPTV.",
     "status": "done",
     "slug": "iptv-op-hisense-smart-tv"
+  },
+  {
+    "keyword": "IPTV voor nachtelijke uren",
+    "angle": "Ontdek de beste IPTV-zenders en content voor late-night kijkers, inclusief 24/7 nieuws, muziek en entertainment voor Nederland en België",
+    "category": "general",
+    "status": "done",
+    "slug": "iptv-voor-nachtelijke-uren"
   }
 ]
