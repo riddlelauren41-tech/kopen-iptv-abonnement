@@ -664,5 +664,12 @@
     "category": "general",
     "status": "done",
     "slug": "iptv-voor-nachtelijke-uren"
+  },
+  {
+    "keyword": "IPTV mesh wifi",
+    "angle": "Hoe je met een mesh wifi netwerk IPTV-buffering vermindert en de stabiliteit verbetert voor meerdere apparaten",
+    "category": "technique",
+    "status": "done",
+    "slug": "iptv-mesh-wifi"
   }
 ]
