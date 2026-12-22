@@ -671,5 +671,12 @@
     "category": "technique",
     "status": "done",
     "slug": "iptv-mesh-wifi"
+  },
+  {
+    "keyword": "IPTV opnemen",
+    "angle": "Programma's opnemen met IPTV: een complete gids",
+    "category": "technique",
+    "status": "done",
+    "slug": "iptv-opnemen"
   }
 ]

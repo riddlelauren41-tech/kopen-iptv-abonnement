@@ -1,0 +1,167 @@
+{
+  "slug": "iptv-opnemen",
+  "title": "IPTV opnemen: Programma's opnemen met IPTV - Een complete gids voor Nederland en België",
+  "date": "2026-12-22",
+  "author": "IPTV Kopen Team",
+  "readTime": 9,
+  "excerpt": "Ontdek hoe je programma's kunt opnemen met IPTV: methodes, apps, tips en veelgestelde vragen voor een onbeperkte kijkervaring.",
+  "cover": "/blog/generated/iptv-opnemen.jpg",
+  "coverAlt": "Persoon die een IPTV-opname plant op een smart-tv met een afstandsbediening en een scherm met een opnamelijst",
+  "category": "technique",
+  "categoryLabel": "Probleemoplossing",
+  "sections": [
+    {
+      "heading": "1. Wat is IPTV-opname en waarom is het handig?",
+      "body": [
+        "<a href=\"https://nl.wikipedia.org/wiki/IPTV\" target=\"_blank\" rel=\"noopener noreferrer\">IPTV</a>-opname is de mogelijkheid om live uitgezonden televisieprogramma's, films of series op te slaan op een opslagmedium, zodat je ze later kunt bekijken op een zelfgekozen moment. In tegenstelling tot traditionele tv, waarbij je afhankelijk bent van een harde recorder van de kabelprovider, biedt IPTV hier een flexibel alternatief dat volledig is geïntegreerd in de app of mediaspeler die je gebruikt. Dit betekent dat je niet gebonden bent aan een vaste uitzendtijd; je kunt bijvoorbeeld een voetbalwedstrijd opnemen terwijl je werkt, of een serie later in de avond kijken zonder spoilers.",
+        "Waarom is dit zo relevant voor IPTV-gebruikers in Nederland en België? Omdat IPTV vaak een enorm aanbod heeft van internationale zenders en themakanalen, loont het om opnames te plannen als je niet altijd live kunt kijken. Denk aan het opnemen van een live talkshow op een Franse zender, of een documentaire op een Engels kanaal dat maar één keer per week wordt uitgezonden. Het gemak van later kijken, zonder dat je de uitzending hoeft te missen, is een van de redenen waarom gebruikers overstappen van traditionele tv naar een IPTV-abonnement.",
+        "Bovendien is de opnamefunctie niet alleen voor live tv; sommige IPTV-apps ondersteunen ook het opnemen van films en series die on demand beschikbaar zijn, al is dat minder gebruikelijk. Het belangrijkste voordeel is dat je een persoonlijke bibliotheek opbouwt van favoriete programma's, die je kunt terugkijken wanneer het jou uitkomt, zonder dat je een abonnement op een aparte cloud-dienst hoeft te nemen. Voor wie graag controle heeft over zijn kijkschema, is IPTV-opname een onmisbare functie.",
+        "Een veelvoorkomend misverstand is dat IPTV-opname ingewikkeld is. In werkelijkheid is het vaak een kwestie van één druk op de knop in de app, mits je de juiste hardware en software hebt ingesteld. In dit artikel leggen we alles stap voor stap uit, zodat je optimaal gebruik kunt maken van je IPTV-abonnement met opname-mogelijkheden."
+      ],
+      "list": [
+        "Opname werkt via een ingebouwde of externe opname-functionaliteit in IPTV-apps zoals TiviMate of IPTV Smarters",
+        "Je hebt een opslagmedium nodig: interne opslag van een apparaat, een USB-stick (op een Android TV-box) of een NAS",
+        "De meeste IPTV-apps ondersteunen plannen van opnames via een EPG (elektronische programmagids)",
+        "Let op: niet alle IPTV-diensten of apps ondersteunen opname; controleer de specificaties van jouw app en abonnement"
+      ]
+    },
+    {
+      "heading": "2. De technische vereisten voor het opnemen van IPTV",
+      "body": [
+        "Om IPTV-programma's succesvol op te kunnen nemen, heb je een aantal technische componenten nodig die samenwerken. Allereerst heb je een stabiele internetverbinding nodig. Hoewel live kijken al een vaste verbinding vereist, is opnemen extra veeleisend: de opnamebuffer moet het stream continu kunnen wegschrijven naar een opslagmedium zonder haperingen. Bij een te trage verbinding of instabiliteit kan de opname corrupt raken, wat resulteert in een onkijkbaar bestand.",
+        "Ten tweede heb je een apparaat nodig dat de opname kan verwerken. Populaire keuzes zijn Android TV-boxen (bijv. Nvidia Shield, Xiaomi Mi Box), een smart-tv met Android TV of een computer met een IPTV-client zoals VLC of Kodi. Deze apparaten hebben voldoende rekenkracht om het 4K-signaal te ontvangen en tegelijkertijd naar je opslag te schrijven. Sommige IPTV-abonnementen, zoals die van <strong>IPTV Kopen</strong>, bieden een directe activatie en werken met meerdere apps, maar de opname-functionaliteit hangt af van de app die je kiest.",
+        "Het derde onderdeel is de opslagruimte. Een 60-minuten durend HD-programma neemt al snel 1 tot 2 GB in beslag, dus een ruime USB-stick (minimaal 32 GB) of een NAS is aan te raden. Voor 4K-opnames heb je nog meer ruimte nodig, soms 4-6 GB per uur. Let op dat de opslag formatteerbaar is naar FAT32, exFAT of NTFS, afhankelijk van het apparaat. Een USB 3.0-aansluiting is aanbevolen voor snellere schrijfsnelheden.",
+        "Tot slot: de juiste IPTV-app. De meeste populaire IPTV-apps, zoals TiviMate, IPTV Smarters, GSE Smart IPTV en Smart IPTV, hebben een opnamefunctie, maar niet alle versies. TiviMate biedt bijvoorbeeld een premium upgrade met opname-ondersteuning, terwijl GSE Smart IPTV standaard opnames ondersteunt met een ingebouwde planner. Zorg dat je de juiste app-versie hebt geïnstalleerd en dat je apparaat compatibel is met de opslagmethode."
+      ],
+      "list": [
+        "Controleer of je apparaat (Android TV-box, Smart TV, computer) voldoende verwerkingskracht heeft voor 4K-opnames",
+        "Kies voor een USB-stick van minimaal 32 GB, formatteer naar geschikt bestandssysteem (exFAT werkt vaak het beste)",
+        "Gebruik een NAS voor een gecentraliseerde opslag, zodat je opnames kunt delen met andere apparaten in huis",
+        "Zorg voor een stabiele internetverbinding van minimaal 25 Mbps (aanbevolen 50 Mbps) voor 4K-opnames zonder haperingen"
+      ]
+    },
+    {
+      "heading": "3. IPTV-opname via TiviMate (stap-voor-stap)",
+      "body": [
+        "TiviMate is een van de meest gewaardeerde IPTV-apps voor Android TV, mede dankzij de robuuste opname-functionaliteit. Het programma ondersteunt plannen van opnames via de EPG, zelfs wanneer de app op de achtergrond draait. Om te beginnen moet je TiviMate in de premium-versie hebben (een eenmalige aankoop) en je IPTV-abonnement, zoals dat van IPTV Kopen, correct geïntegreerd hebben. De app detecteert automatisch de kanalen en programma's.",
+        "De eerste stap is het instellen van de opslag. Ga naar Instellingen &gt; Opname &gt; Opslaglocatie en kies een externe schijf of NAS-map. TiviMate test of de map beschrijfbaar is. Daarna kun je via de EPG (programmagids) een programma selecteren dat je wilt opnemen. Houd de 'OK'-toets ingedrukt of klik op het opname-icoon (een rode cirkel). Je krijgt opties: éénmalige opname, of een serie-opname (elke aflevering). Kies je voorkeur en bevestig.",
+        "TiviMate slaat de opnames op in individuele mappen per kanaal, met de datum en titel in de bestandsnaam. De opnames worden weergegeven in een aparte 'Opnames'-sectie, waar je ze kunt afspelen, verwijderen of delen. De app biedt ook de mogelijkheid om opnames te plannen voor toekomstige uitzendingen, zelfs als de app is gesloten (mits de box actief blijft). Let op: de Android TV-box moet in de slaapstand kunnen blijven staan, niet uitschakelen, anders mislukt de opname.",
+        "Een handige functie is dat TiviMate opnames kan comprimeren of transcoderen, maar dat is niet standaard. Voor de beste kwaliteit raden we aan om de originele stream (TS of M3U8) op te slaan. Als je een serie opneemt, kun je instellen dat only nieuwe afleveringen worden toegevoegd. Het nadeel? TiviMate werkt alleen op Android TV, dus geen iOS of Windows. Maar voor wie een Android TV-box heeft, is dit de beste oplossing voor IPTV-opname."
+      ],
+      "list": [
+        "Stap 1: Open TiviMate, ga naar Instellingen &gt; Opname &gt; Opslaglocatie en kies een externe schijf",
+        "Stap 2: Open de EPG, selecteer een programma en kies 'Opnemen' (of 'Opname plannen')",
+        "Stap 3: Kies tussen eenmalige opname of serie-opname (alle afleveringen)",
+        "Stap 4: Controleer of de box in slaapstand blijft (niet uitschakelt) en zorg voor voldoende opslagruimte"
+      ]
+    },
+    {
+      "heading": "4. IPTV-opname met IPTV Smarters Pro",
+      "body": [
+        "IPTV Smarters Pro is een andere populaire app die beschikbaar is voor Android, iOS, Smart TV’s en Fire TV. De opname-functionaliteit zit ingebouwd in de app, maar werkt iets anders dan die van TiviMate. In IPTV Smarters Pro kun je opnames starten vanuit het live tv-scherm, door op de 'Record'-knop te drukken die verschijnt wanneer je op het scherm tikt (op mobiele apparaten) of via de afstandsbediening op een TV-box. De app slaat de opname standaard op in het interne geheugen van het apparaat, tenzij je een SD-kaart of USB-stick hebt ingesteld.",
+        "Het instellen van de opslaglocatie is essentieel, want anders kan het interne geheugen snel vol raken. Ga naar Instellingen &gt; Opslag &gt; Opname-opslag en kies de gewenste locatie. Op Android-apparaten kun je ook kiezen voor een clouddienst (bijv. Google Drive), maar dat is vaak langzamer en minder betrouwbaar. IPTV Smarters Pro biedt geen geavanceerde planner zoals TiviMate; je kunt alleen opnames starten terwijl je naar een programma kijkt, of opnames plannen via de EPG (in sommige versies). Dit maakt het minder geschikt voor het opnemen van programma's die je niet live kunt volgen.",
+        "Toch is IPTV Smarters Pro heel handig voor wie onderweg is, bijvoorbeeld op een smartphone of tablet. Je kunt een programma opnemen terwijl je naar een ander kijkt (mits het apparaat meerdere streams aankan). De app ondersteunt ook het pauzeren en hervatten van live tv, wat een alternatief is voor opname. Houd rekening met dat de opnames in een eigen formaat worden opgeslagen (TS), die je niet altijd op een computer kunt afspelen zonder converter. Het is daarom aan te raden om opnames te exporteren naar een universeel formaat zoals MP4 via een andere app.",
+        "Een veelvoorkomend probleem is dat de opname stopt wanneer de app op de achtergrond wordt gezet of het apparaat in slaapstand gaat. Oplossing: installeer een app die de CPU waakt houdt, zoals 'Keep Screen On' of 'Caffeine'. Of gebruik een Android TV-box die nooit uitschakelt. Voor een soepele ervaring is een NAS of externe harde schijf via USB aan te raden, omdat die de belasting van het interne geheugen vermindert."
+      ],
+      "list": [
+        "Open IPTV Smarters Pro, start een live programma en tik op de 'Record'-knop (rode cirkel)",
+        "Stel de opslaglocatie in: Instellingen &gt; Opslag &gt; Opname-opslag (kies externe schijf of SD-kaart)",
+        "Plannen van opnames is beperkt; gebruik de EPG alleen voor directe opname van het huidige programma",
+        "Voorkom dat de app sluit: schakel batterijoptimalisatie uit voor IPTV Smarters Pro"
+      ]
+    },
+    {
+      "heading": "5. Opname via GSE Smart IPTV en Smart IPTV",
+      "body": [
+        "GSE Smart IPTV is een zeer flexibele IPTV-speler, beschikbaar voor iOS, Android, Windows en Mac. De opname-functionaliteit is een van de sterkste punten, omdat de app een ingebouwde planner heeft die via de EPG werkt, net als TiviMate. Je kunt een programma tot zeven dagen van tevoren plannen, en de app kan zelfs op de achtergrond opnemen terwijl je andere apps gebruikt. Dit is ideaal voor wie een tablet of iPhone gebruikt als primaire TV-ontvanger.",
+        "Om een opname in GSE Smart IPTV te maken, open je de EPG, langtik je op een programma en kies je 'Opnemen'. De app vraagt om een opslaglocatie (interne opslag, cloud of externe drive). GSE ondersteunt meerdere opslagbronnen tegelijk, dus je kunt opnames verdelen over een USB-stick en een NAS. Een nadeel is dat de opnames worden opgeslagen in een eigen database; je kunt de bestanden niet direct als MP4 openen, maar je kunt ze via de app exporteren naar een externe map.",
+        "Smart IPTV is een eenvoudigere app, met name populair op Samsung Smart TV’s en LG TV’s. De opname-functie is beperkter: je kunt alleen live opname starten door op 'Rec' te klikken op de app-interface. De opnames worden opgeslagen in het interne geheugen van de TV, wat snel vol raakt. Smart IPTV ondersteunt opnames niet via een planner, en de opnamestop is handmatig. Dit is vooral handig voor korte programma's of als je even weg moet. Voor langere opnames is het minder geschikt.",
+        "Welke app je kiest, hangt af van je apparaat. Voor een NAS-gebruiker is GSE Smart IPTV de beste keuze, omdat je opnames direct naar een netwerkschijf kunt schrijven. Smart IPTV is alleen voor TV’s, dus geen ondersteuning voor andere apparaten. Beide apps werken uitstekend met IPTV Kopen, omdat het abonnement compatibel is met alle gangbare spelers."
+      ],
+      "list": [
+        "GSE Smart IPTV: via EPG langtikken op programma en 'Opnemen' kiezen, opslag instellen in instellingen",
+        "Smart IPTV: start live tv, druk op 'Rec' op afstandsbediening, opname stopt handmatig",
+        "GSE ondersteunt planner tot 7 dagen vooruit; Smart IPTV alleen directe opname",
+        "Exporteer GSE-opnames naar MP4 via de 'Export'-functie in de app voor gebruik op andere apparaten"
+      ]
+    },
+    {
+      "heading": "6. Hoe kun je opnames plannen op een NAS of cloudopslag?",
+      "body": [
+        "Voor gebruikers die veel opnames willen maken en bewaren, is een NAS (Network Attached Storage) de beste oplossing. Een NAS is een centrale server op je thuisnetwerk waarop je meerdere terabytes aan opslag hebt. IPTV-apps zoals TiviMate en GSE Smart IPTV kunnen opnames direct naar een NAS-map schrijven, mits je de NAS als netwerkschijf hebt gemonteerd. Het voordeel is dat je opnames overal in huis kunt bekijken, op elk apparaat, en dat je geen externe kabels of USB-sticks nodig hebt.",
+        "Het instellen van een NAS voor IPTV-opname vereist dat je een netwerkpad opgeeft in de app. Bij TiviMate ga je naar Opname-instellingen &gt; Opslaglocatie &gt; Netwerkopslag (SMB) en vul je het pad in (bijv. //NAS-ip/IPTV-opnames). Zorg dat de NAS toegankelijk is zonder wachtwoord of met een vaste inlog. Gebruik een vaste IP voor de NAS in je router, zodat de verbinding stabiel blijft. GSE Smart IPTV ondersteunt FTP en SMB, dus je kunt ook een FTP-server op de NAS inrichten.",
+        "Als alternatief voor een NAS kun je cloudopslag gebruiken, zoals Google Drive, OneDrive of Dropbox. Dit is vooral handig voor wie onderweg opnames wil bekijken, maar het heeft nadelen: de uploadsnelheid is vaak lager dan de snelheid waarmee de stream binnenkomt, waardoor opnames kunnen haperen of stoppen. Daarnaast zijn clouddiensten niet onbeperkt in de gratis versies. Voor een paar opnames per week is het prima, maar voor serieuze IPTV-gebruikers met een <a href=\"/iptv-abonnement\">IPTV abonnement</a> raden we een fysieke NAS aan.",
+        "Een derde optie is een Raspberry Pi met een externe harde schijf, die als mini-NAS dienstdoet. Dit is betaalbaar en energiezuinig. Je installeert Samba of OpenMediaVault, en koppelt de map aan je IPTV-app. Het voordeel is dat de Pi altijd aan staat, waardoor je geen onderbrekingen hebt. Houd er rekening mee dat de schrijfsnelheid van een Pi via USB 2.0 traag kan zijn; gebruik een Pi 4 of 5 met USB 3.0 voor 4K-opnames."
+      ],
+      "list": [
+        "Kies een NAS (bijv. Synology, QNAP) en maak een gedeelde map aan voor opnames",
+        "Monteer de NAS-map in de IPTV-app via SMB of FTP (TiviMate: Netwerkopslag)",
+        "Stel een vast IP-adres in voor de NAS in je router voor een stabiele verbinding",
+        "Alternatief: cloudopslag (Google Drive) alleen voor incidenteel gebruik, niet voor 4K"
+      ]
+    },
+    {
+      "heading": "7. Tips voor het beheren en afspelen van IPTV-opnames",
+      "body": [
+        "Zodra je opnames hebt, wil je ze beheren en later afspelen zonder gedoe. De meeste IPTV-apps hebben een ingebouwde media-speler die de opnames direct kan afspelen, maar als je ze naar een computer wilt overzetten, kunnen er problemen ontstaan met codecs. De meeste IPTV-opnames worden opgeslagen als TS-bestanden (Transport Stream), die door mediaspelers zoals VLC, Plex of Kodi kunnen worden afgespeeld. Als je ze op een Apple-apparaat wilt bekijken, moet je ze converteren naar MP4 of MKV.",
+        "Een handige tool voor het converteren van TS naar MP4 is HandBrake (gratis, voor Windows, Mac, Linux). Hiermee kun je ook de grootte verkleinen zonder veel kwaliteitsverlies. Als je een NAS hebt, kun je Plex Media Server installeren, die automatisch de TS-bestanden herkent en transcodes wanneer dat nodig is. Zo kun je opnames op elk scherm afspelen, van je TV tot je smartphone, zonder handmatig converteren. Plex biedt ook een 'DVR'-functie, maar die is meestal voor traditionele tv-ontvangers, niet voor IPTV.",
+        "Orde houden in je opnames is belangrijk als je veel opneemt. Maak een mapstructuur per genre, zender of datum. Bij TiviMate kun je opnames sorteren op datum, kanaal of titel. Overweeg om oude opnames te verwijderen na het kijken, of ze te archiveren op een externe harde schijf. Een opslag van 1 TB kan ongeveer 500 uur aan HD-opnames bevatten, dus plan je opslagstrategie. Houd ook rekening met auteursrechten: bewaar opnames alleen voor privégebruik en verspreid ze niet via internet.",
+        "Sommige IPTV-apps ondersteunen 'timeshift', een tijdelijke buffer waarmee je live tv kunt pauzeren en terugspoelen zonder opname. Dit is handig voor programma's die je niet wilt bewaren, maar wel even wilt onderbreken. Timeshift gebruikt opslag op het apparaat, maar overschrijft continu. Dit is geen permanente opname, maar een handig alternatief voor momenten dat je geen opname wilt starten. Zorg dat je apparaat voldoet aan de eisen voor timeshift (meestal een kleine buffer van 15-30 minuten)."
+      ],
+      "list": [
+        "Gebruik VLC of Kodi voor het afspelen van TS-bestanden op computer of TV",
+        "Converteer naar MP4 met HandBrake voor Apple-apparaten of smart-tv's zonder TS-ondersteuning",
+        "Beheer opnames met een NAS en Plex voor een centrale bibliotheek",
+        "Verwijder oude opnames regelmatig om opslagruimte vrij te maken"
+      ]
+    },
+    {
+      "heading": "8. Veelvoorkomende problemen en oplossingen bij IPTV-opname",
+      "body": [
+        "Hoewel IPTV-opname over het algemeen stabiel verloopt, kunnen er zich problemen voordoen. Het meest voorkomende probleem is dat de opname niet start of halverwege stopt. Dit wordt vaak veroorzaakt door een onvoldoende stabiele internetverbinding. Bij het opnemen wordt de stream constant gebufferd, en als de buffer leeg raakt, stopt de opname. Oplossing: controleer je internetsnelheid, gebruik een bekabelde verbinding in plaats van wifi, en sluit andere apparaten af die bandbreedte gebruiken.",
+        "Een tweede veelvoorkomend probleem is dat de opslag vol raakt tijdens de opname. IPTV-streams kunnen variëren in bitrate, dus een 4K-stream neemt meer ruimte in dan een SD-stream. De app geeft meestal een waarschuwing, maar als die niet komt, mislukt de opname. Voorkom dit door vooraf voldoende vrije ruimte te reserveren. Gebruik een opslag met minimaal 50 GB vrij voor een week aan geplande opnames. Voor langdurige series is een NAS met 500 GB of meer aan te raden.",
+        "Problemen met de EPG kunnen ook opnames verstoren. Als de EPG geen programmagegevens heeft voor een kanaal (geen 'now/next'), kan de planner niet werken. Dit komt soms voor bij minder populaire kanalen of bij IPTV-diensten die geen volledige EPG leveren. Controleer of je IPTV-abonnement een EPG biedt, en werk de EPG regelmatig bij in de app. Bij IPTV Kopen is de EPG meestal up-to-date, maar als het hapert, kun je een externe EPG-bron (XMLTV) toevoegen in de app.",
+        "Ten slotte kan het apparaat te weinig rekenkracht hebben om live te kijken en tegelijk op te nemen. Vooral oudere Android TV-boxen (bijv. met 1 GB RAM) kunnen moeite hebben met 4K-opnames. Upgrade naar een box met minimaal 2 GB RAM en een quad-core processor. Als je een Raspberry Pi gebruikt, zorg dan voor een actieve koeling, omdat oververhitting de opname kan stoppen. Bij twijfel: test eerst met een korte opname (5 minuten) voordat je een lang programma opneemt."
+      ],
+      "list": [
+        "Probleem: opname stopt halverwege → controleer internetverbinding, gebruik bekabeld",
+        "Probleem: volle opslag → reserveer minimaal 50 GB vrij, gebruik NAS voor langere termijn",
+        "Probleem: EPG-fout → werk EPG bij in app of voeg een alternatieve EPG-url toe",
+        "Probleem: apparaat overbelast → sluit andere apps, upgrade naar een krachtigere box"
+      ]
+    },
+    {
+      "heading": "Meer weten?",
+      "body": [
+        "Lees ook ons artikel over <a href=\"/nieuws/iptv-watch-party\">IPTV Watch Party: Samen TV Kijken op Afstand – Complete Gids</a>."
+      ],
+      "list": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kan ik een IPTV-opname plannen terwijl ik niet thuis ben?",
+      "a": "Ja, dat is mogelijk als je apparaat (bijv. een Android TV-box) aan blijft staan en de IPTV-app op de achtergrond actief blijft. In TiviMate kun je de opname plannen via de EPG, en de app start de opname ook wanneer je niet thuis bent. Zorg dat de box niet uitschakelt door 'slaapstand' uit te schakelen. Sommige apps zoals GSE Smart IPTV ondersteunen dit ook. Houd er rekening mee dat de opname mislukt als de internetverbinding thuis uitvalt."
+    },
+    {
+      "q": "Hoeveel opslagruimte heb ik nodig voor een uur 4K IPTV-opname?",
+      "a": "Een uur 4K IPTV-opname (H.264-codec, 25-30 Mbps) neemt ongeveer 11 tot 13 GB in beslag. Bij H.265 (HEVC) is dat lager, ongeveer 5-7 GB per uur. Het hangt af van de bitrate die de IPTV-dienst gebruikt. Voor een gemiddeld HD-programma (720p) is 1,5-2 GB per uur normaal. Als je veel opnames maakt, is een NAS met 2 TB of meer aan te raden. Gebruik een opslag met voldoende schrijfsnelheid; trage USB 2.0 kan problemen geven met 4K."
+    },
+    {
+      "q": "Werkt IPTV-opname met de IPTV Kopen dienst op alle apps?",
+      "a": "Het IPTV Kopen-abonnement is compatibel met alle gangbare IPTV-apps, waaronder TiviMate, IPTV Smarters, GSE Smart IPTV en Smart IPTV. De opname-functionaliteit is echter afhankelijk van de app, niet van het abonnement. TiviMate en GSE Smart IPTV hebben de beste opname-ondersteuning. IPTV Smarters heeft een beperktere planner. Zorg dat je de nieuwste versie van de app gebruikt en een geschikt opslagmedium aansluit. Het abonnement zelf blokkeert opnames niet."
+    },
+    {
+      "q": "Kan ik opnames maken op een Samsung of LG Smart TV zonder aparte box?",
+      "a": "Ja, maar de mogelijkheden zijn beperkt. Op Samsung- en LG TV's met ingebouwde Smart IPTV-app kun je live opname starten via de 'Rec'-knop, maar er is geen planner. De opnames worden opgeslagen in het interne geheugen van de TV (meestal 1-4 GB vrij, dus slechts 30-60 minuten HD-opname). Voor langere opnames of series raden we een Android TV-box aan (bijv. Nvidia Shield) met TiviMate, die een planner en externe opslag ondersteunt. Sommige TV's laten ook USB-opslag toe, maar check de handleiding."
+    },
+    {
+      "q": "Waarom zie ik geen 'opname'-knop in mijn IPTV-app?",
+      "a": "Er zijn twee mogelijke oorzaken. Ten eerste kan het zijn dat de app geen opname ondersteunt in de gratis versie; TiviMate vereist bijvoorbeeld een premium-upgrade. Ten tweede kan het zijn dat de opnamefunctie alleen beschikbaar is op bepaalde apparaten (bijv. alleen Android TV, niet iOS). Controleer de instellingen van de app en of je de nieuwste versie hebt. Bij IPTV Smarters moet je soms de opname-functie inschakelen in de instellingen. Soms werkt het pas na het verbinden van een externe opslag."
+    },
+    {
+      "q": "Kan ik opnames omzetten naar een formaat voor op mijn iPhone of iPad?",
+      "a": "Ja, dat is mogelijk. De opnames zijn vaak in TS-formaat, dat niet native op iOS wordt ondersteund. Gebruik een converter zoals HandBrake om TS naar MP4 om te zetten (H.264-codec). Zet het bestand vervolgens over naar je iPhone via iTunes bestandsdeling, of via clouddiensten zoals Google Drive of OneDrive. Je kunt ook een app zoals VLC voor iOS installeren, die TS-bestanden direct kan afspelen zonder conversie. Houd er rekening mee dat TS-bestanden groot zijn; MP4 is compacter."
+    }
+  ]
+}
