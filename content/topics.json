@@ -720,5 +720,12 @@
     "category": "install",
     "status": "done",
     "slug": "iptv-installeren-op-tcl-smart-tv"
+  },
+  {
+    "keyword": "IPTV Plex integratie",
+    "angle": "Hoe integreer je IPTV met Plex voor een alles-in-één mediaserver",
+    "category": "technique",
+    "status": "done",
+    "slug": "iptv-plex-integratie"
   }
 ]
